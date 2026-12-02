@@ -1,0 +1,78 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Student_1\\PR_11.1 C\u002B\u002B\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BAAD3FF8-C50B-4C69-8B59-0AEF699F03F2}|UnitTest_11.1 C\u002B\u002B\\UnitTest_11.1 C\u002B\u002B.vcxproj|C:\\Student_1\\PR_11.1 C\u002B\u002B\\UnitTest_11.1 C\u002B\u002B\\UnitTest_11.1 C\u002B\u002B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BAAD3FF8-C50B-4C69-8B59-0AEF699F03F2}|UnitTest_11.1 C\u002B\u002B\\UnitTest_11.1 C\u002B\u002B.vcxproj|solutionrelative:UnitTest_11.1 C\u002B\u002B\\UnitTest_11.1 C\u002B\u002B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6263B8AB-4974-443D-8388-49CF91B8070F}|PR_11.1 C\u002B\u002B.vcxproj|C:\\Student_1\\PR_11.1 C\u002B\u002B\\PR_11.1 C\u002B\u002B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6263B8AB-4974-443D-8388-49CF91B8070F}|PR_11.1 C\u002B\u002B.vcxproj|solutionrelative:PR_11.1 C\u002B\u002B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08E0E742-D3A4-453D-BCDA-FB088B8847CD}|Solution Items{08E0E742-D3A4-453D-BCDA-FB088B8847CD}|C:\\Users\\admin\\Desktop\\t.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest_11.1 C\u002B\u002B.cpp",
+              "DocumentMoniker": "C:\\Student_1\\PR_11.1 C\u002B\u002B\\UnitTest_11.1 C\u002B\u002B\\UnitTest_11.1 C\u002B\u002B.cpp",
+              "RelativeDocumentMoniker": "UnitTest_11.1 C\u002B\u002B\\UnitTest_11.1 C\u002B\u002B.cpp",
+              "ToolTip": "C:\\Student_1\\PR_11.1 C\u002B\u002B\\UnitTest_11.1 C\u002B\u002B\\UnitTest_11.1 C\u002B\u002B.cpp",
+              "RelativeToolTip": "UnitTest_11.1 C\u002B\u002B\\UnitTest_11.1 C\u002B\u002B.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-02T22:13:58.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "t.txt",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\t.txt",
+              "RelativeDocumentMoniker": "..\\..\\Users\\admin\\Desktop\\t.txt",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\t.txt",
+              "RelativeToolTip": "..\\..\\Users\\admin\\Desktop\\t.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-12-02T21:47:40.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PR_11.1 C\u002B\u002B.cpp",
+              "DocumentMoniker": "C:\\Student_1\\PR_11.1 C\u002B\u002B\\PR_11.1 C\u002B\u002B.cpp",
+              "RelativeDocumentMoniker": "PR_11.1 C\u002B\u002B.cpp",
+              "ToolTip": "C:\\Student_1\\PR_11.1 C\u002B\u002B\\PR_11.1 C\u002B\u002B.cpp",
+              "RelativeToolTip": "PR_11.1 C\u002B\u002B.cpp",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-02T21:44:52.998Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

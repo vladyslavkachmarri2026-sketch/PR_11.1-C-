@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path="../../Users/admin/Desktop/t.txt" />
+  </Folder>
+  <Project Path="PR_11.1 C++.vcxproj" />
+  <Project Path="UnitTest_11.1 C++/UnitTest_11.1 C++.vcxproj" />
+</Solution>
